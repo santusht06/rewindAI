@@ -1,7 +1,5 @@
 # Rewind
 
-![AI Maintained](https://img.shields.io/badge/readme-AI%20maintained-blue)
-
 Rewind is a TV-first story companion for supported titles. Viewers can ask questions about plot, characters, and scenes while watching. The service retrieves timestamped evidence from authorized subtitle assets, applies spoiler rules on the server, and returns cited answers or abstains when evidence is insufficient.
 
 The repository contains a FastAPI backend, a static 10-foot TV web client, subtitle ingestion and retrieval services, operational scripts, automated tests, and a detailed product/engineering requirements package.
