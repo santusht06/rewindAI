@@ -33,6 +33,8 @@ After startup:
 
 The default local database is SQLite. Without `GEMINI_API_KEY`, the app uses deterministic mock AI providers for local development and tests. Do not expose the development service to an untrusted network; the current viewer and admin identity checks are not production authentication.
 
+## Main Capabilities
+
 - Browse published titles and create a viewing session with manual playback progress.
 - Ingest SRT and WebVTT assets, split them into timestamped chunks, and publish an indexed content version.
 - Ask title-scoped questions and receive evidence-grounded responses with scene citations or a safe abstention.
@@ -49,8 +51,6 @@ Rewind does not currently synchronize with third-party streaming playback or obt
 | Path | Purpose |
 |---|---|
 | `services/api/` | FastAPI application, API routes, domain logic, persistence, ingestion, retrieval, and AI providers |
-| `apps/tv-client/` | Static television client and remote navigation code |
-| `tests/` | API, persistence, ingestion, safety, client, operations, and demo tests |
 | `ops/` | Packaging, backup/restore, and operational runbooks |
 | `docs/development/` | Implementation status, decisions, known issues, traceability, and release documents |
 | `Rewind_Complete_Project_Documentation_Package/requirements/` | Product and engineering source-of-truth requirements |
