@@ -1,5 +1,7 @@
 # Rewind
 
+![AI Maintained](https://img.shields.io/badge/readme-AI%20maintained-blue)
+
 Rewind is a TV-first story companion for supported titles. Viewers can ask questions about plot, characters, and scenes while watching. The service retrieves timestamped evidence from authorized subtitle assets, applies spoiler rules on the server, and returns cited answers or abstains when evidence is insufficient.
 
 The repository contains a FastAPI backend, a static 10-foot TV web client, subtitle ingestion and retrieval services, operational scripts, automated tests, and a detailed product/engineering requirements package.
@@ -13,8 +15,6 @@ The core prototype and demo flows are implemented; the local automated suite pas
 For the complete setup, configuration, migration, test, and troubleshooting steps, see [Getting Started](docs/GETTING_STARTED.md).
 
 ```bash
-python3 -m venv .venv
-. .venv/bin/activate
 python -m pip install --upgrade pip
 pip install -e ".[dev]"
 alembic upgrade head
@@ -66,4 +66,3 @@ Rewind does not currently synchronize with third-party streaming playback or obt
 - [Acceptance criteria](Rewind_Complete_Project_Documentation_Package/requirements/08_TESTING_AND_ACCEPTANCE_CRITERIA.md)
 - [Implementation status](docs/development/IMPLEMENTATION_STATUS.md)
 - [Known issues and open decisions](docs/development/KNOWN_ISSUES.md)
-- [Project checklist](checklist.md)
