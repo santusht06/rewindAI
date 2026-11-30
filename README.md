@@ -51,6 +51,8 @@ Rewind does not currently synchronize with third-party streaming playback or obt
 | Path | Purpose |
 |---|---|
 | `services/api/` | FastAPI application, API routes, domain logic, persistence, ingestion, retrieval, and AI providers |
+| `apps/tv-client/` | Static television client and remote navigation code |
+| `tests/` | API, persistence, ingestion, safety, client, operations, and demo tests |
 | `ops/` | Packaging, backup/restore, and operational runbooks |
 | `docs/development/` | Implementation status, decisions, known issues, traceability, and release documents |
 | `Rewind_Complete_Project_Documentation_Package/requirements/` | Product and engineering source-of-truth requirements |
