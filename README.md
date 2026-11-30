@@ -15,6 +15,8 @@ The core prototype and demo flows are implemented; the local automated suite pas
 For the complete setup, configuration, migration, test, and troubleshooting steps, see [Getting Started](docs/GETTING_STARTED.md).
 
 ```bash
+python3 -m venv .venv
+. .venv/bin/activate
 python -m pip install --upgrade pip
 pip install -e ".[dev]"
 alembic upgrade head
@@ -30,8 +32,6 @@ After startup:
 - Readiness: <[http://127.0.0.1:8000/health/ready](http://127.0.0.1:8000/health/ready)>
 
 The default local database is SQLite. Without `GEMINI_API_KEY`, the app uses deterministic mock AI providers for local development and tests. Do not expose the development service to an untrusted network; the current viewer and admin identity checks are not production authentication.
-
-## Main Capabilities
 
 - Browse published titles and create a viewing session with manual playback progress.
 - Ingest SRT and WebVTT assets, split them into timestamped chunks, and publish an indexed content version.
@@ -66,3 +66,4 @@ Rewind does not currently synchronize with third-party streaming playback or obt
 - [Acceptance criteria](Rewind_Complete_Project_Documentation_Package/requirements/08_TESTING_AND_ACCEPTANCE_CRITERIA.md)
 - [Implementation status](docs/development/IMPLEMENTATION_STATUS.md)
 - [Known issues and open decisions](docs/development/KNOWN_ISSUES.md)
+- [Project checklist](checklist.md)
